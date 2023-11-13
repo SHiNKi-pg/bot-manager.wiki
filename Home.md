@@ -8,5 +8,5 @@ BotManagerのWikiへようこそ。
 別キャラのBotも管理・運用できるようにならないかなぁと思って作ったのがこれです。  
 
 ## カルミナ
-[プリコネRのギルド](https://priconne-redive.jp/character/)で唯一のアイドルギルド。特別感あって良きですね🤗  
+[プリコネRのギルド](https://priconne-redive.jp/character/#guild_04)で唯一のアイドルギルド。特別感あって良きですね🤗  
 ちなみに私はノゾミ推しでございます😎
